@@ -1,4 +1,4 @@
-#General Requirement Statement Notes
+# General Requirement Statement Notes
 
 Software requirements express what is needed on a software product with the idea of fixing a real-life problem. 
 
